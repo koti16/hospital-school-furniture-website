@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Detail</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<section class="product-page">
+
+  <!-- LEFT: Viewer (Image now, 3D later) -->
+ <div class="viewer">
+  <img id="rotateImage" src="images/hospital/ot-light-360/01.jpg" alt="360 View">
+</div>
+
+
+
+  
+
+  <!-- RIGHT: Product Info -->
+  <div class="product-info">
+    <h2 id="productName">Product Name</h2>
+    <p class="category">
+      Category: <span id="productCategory"></span>
+    </p>
+
+    <p id="productDescription">
+      Product description will appear here.
+    </p>
+
+    <h4>Specifications</h4>
+    <ul>
+      <li>High quality materials</li>
+      <li>Durable & long lasting</li>
+      <li>Suitable for institutional use</li>
+    </ul>
+
+    <button class="btn">Enquire Now</button>
+  </div>
+
+</section>
+<div id="footer"></div>
+<script src="js/rotate360.js"></script>
+
+<script src="js/main.js"></script>
+<script src="js/product.js"></script>
+</body>
+</html>
